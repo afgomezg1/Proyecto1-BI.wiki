@@ -1,5 +1,5 @@
 # Integrantes
-- Andrés Felipe Gómez García
+- Andrés Felipe Gómez García - 202021189
 -
 -
 # Documentación del Proceso de Aprendizaje Automático
