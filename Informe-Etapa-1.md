@@ -75,7 +75,11 @@ Es importante resaltar que las explicaciones detalladas y completas están en el
 ### Detalle de los modelos
 
 - **K-Nearest Neighbors (Juan Miguel Manrique Cruz):**  
-  Clasificador basado en la cercanía de un punto a sus vecinos más próximos. Se probó con distintos valores de *k* y métricas de distancia. Aunque tuvo buen desempeño, presentó mayor variabilidad y tiempos de cómputo más altos, lo que afecta su escalabilidad.
+  Clasificador basado en la cercanía de un punto a sus vecinos más próximos. Se probó con distintos valores de *k* y métricas de distancia.
+  Para un texto nuevo, el algoritmo busca los k más parecidos, según una distancia, y vota la clase más común. De usar pesos por distancia, los vecinos 
+  más cercanos cuentan más.
+  KNN compara contra muchos textos; así que la predicción puede volverse más lenta si el histórico crece mucho.
+  Aunque tuvo buen desempeño, presentó mayor variabilidad, y un F-score un poco más bajo al compararlo con los demás modelos.
 
 - **Regresión Logística (Andrés Felipe Gómez García):**  
   Modelo lineal que estima probabilidades de pertenencia a cada clase. Sirvió como baseline y alcanzó un **F1-macro de 0.948**, con estabilidad entre clases pero menor recall en ODS1, lo que evidencia la dificultad de esta clase minoritaria.
