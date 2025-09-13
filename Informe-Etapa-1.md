@@ -173,7 +173,10 @@ La validación cruzada 5-fold obtuvo un F1-macro = 0.965, lo que anticipa un ren
 
 - **Regresión Logística (Andrés Felipe Gómez García):** 
 
-- **Naive Bayes Multinomial (Sebastián Contreras Salazar):**  
+- **Naive Bayes Multinomial (Sebastián Contreras Salazar):** 
+
+## **Video explicativo**
+[Video explicativo del proyecto y resultados](https://youtu.be/m4uNI1-nogM) 
 
 # Trabajo en Equipo  
 
