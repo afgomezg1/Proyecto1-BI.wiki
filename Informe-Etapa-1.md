@@ -66,7 +66,6 @@
 
 # Resultados
 
-# Trabajo en Equipo
 ### Trabajo en Equipo  
 
 | Integrante                  | Rol(es)                         | Tareas realizadas                                                                                     | Tiempo (horas) | Algoritmo trabajado      | Retos y soluciones                                                                                           | Uso de ChatGPT                                                                                                   |
