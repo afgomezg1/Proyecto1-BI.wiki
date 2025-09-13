@@ -145,7 +145,9 @@ Es importante resaltar que las explicaciones detalladas y completas están en el
 
 ---
 
-### Detalle de los modelos
+## Detalle de los modelos
+
+Los modelos se encuentran detallados en el notebook. Acá se resumen algunos aspectos generales de los modelos implementados.
 
 - **K-Nearest Neighbors (Juan Miguel Manrique Cruz):**  
   Clasificador basado en la cercanía de un punto a sus vecinos más próximos. Se probó con distintos valores de *k* y métricas de distancia.
@@ -163,6 +165,8 @@ Es importante resaltar que las explicaciones detalladas y completas están en el
   Con representaciones **TF-IDF**, el modelo alcanzó un **F1-macro de 0.961** y una **exactitud del 96.3%**, con métricas equilibradas en todas las clases (ODS1: 0.95, ODS3: 0.96, ODS4: 0.97). Esto demuestra que clasifica de forma confiable y consistente, incluso con el desbalance de datos. Además, ofrece interpretabilidad al identificar las palabras clave más representativas de cada ODS.
 
 # Resultados
+
+Los resultados detallados de cada modelo con el conjunto de test y del mejor modelo con el conjunto de validación se encuentran en el notebook. En lo siguiente, se resume de manera general los resultados de cada modelo.
 
 - **K-Nearest Neighbors (Juan Miguel Manrique Cruz):** 
 La validación cruzada 5-fold obtuvo un F1-macro = 0.965, lo que anticipa un rendimiento estable fuera de muestra. En train, el modelo logra accuracy = 0.953 y balanced accuracy = 0.952: en términos simples, acierta cerca del 95% de los casos y lo hace de forma equilibrada entre clases. Por clase, el F1 es 0.937 para ODS1, 0.953 para ODS3 y 0.961 para ODS4; la ligera menor puntuación en ODS1 sugiere mayor solapamiento de vocabulario con otras categorías, pero el desempeño sigue siendo alto. En conjunto, la cercanía entre accuracy y balanced accuracy, y los F1 similares por clase, indican que KNN discrimina bien sin depender de una clase dominante y constituye una opción sólida para el despliegue. En el notebook se pueden ver los resultados más a detalle.
