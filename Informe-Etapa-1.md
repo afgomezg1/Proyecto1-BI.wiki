@@ -67,11 +67,18 @@
 # Resultados
 
 # Trabajo en Equipo
-|Integrante|Roles|Tareas|Tiempo (horas)|Algoritmo|Retos y Soluciones|Uso de ChatGPT|
-|----------|-----|------|--------------|---------|------------------|--------------|
-|Juan Miguel Manrique Cruz|||||||
-|Andrés Felipe Gómez García|||||||
-|Sebastián Contreras Salazar|||||||
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+Integrante | Rol(es) | Tareas realizadas | Tiempo (horas) | Algoritmo trabajado | Retos y soluciones | Uso de ChatGPT
+-- | -- | -- | -- | -- | -- | --
+Juan Miguel Manrique Cruz | Líder de analítica | Implementación del modelo Naive Bayes, validación de métricas y documentación del mejor modelo | 14 | Naive Bayes Multinomial | Dificultad en la clase minoritaria (ODS1); se resolvió ajustando parámetros de suavizado y usando bigramas | Explicación de resultados y apoyo en análisis de palabras clave para relacionarlas con los ODS
+Andrés Felipe Gómez García | Líder de datos | Preparación y limpieza de datos, gestión de repositorio y depuración de los archivos Excel | 11 | K-Nearest Neighbors (KNN) | Variabilidad en resultados y tiempos altos de cómputo; se resolvió optimizando hiperparámetros y limitando k | Apoyo para interpretar métricas y sugerencias de optimización de parámetros
+Sebastián Contreras Salazar | Líder de proyecto y de negocio | Coordinación del equipo, definición de fechas y entregables, conexión con el contexto UNFPA | 12 | Regresión Logística | Ajustar el modelo frente al desbalance de clases; se resolvió aplicando validación estratificada | Redacción de explicaciones técnicas y apoyo en estructura de entregables
+
+</body></html><!--EndFragment-->
+</body>
+</html>
 
 ## Distribución de Puntos
 |Integrante|Puntos|
