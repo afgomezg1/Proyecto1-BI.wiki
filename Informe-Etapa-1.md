@@ -101,3 +101,7 @@
 - **Reunión de ideación:** Discusión sobre el problema de negocio, los ODS seleccionados y los enfoques analíticos a emplear.  
 - **Reuniones de seguimiento:** Se realizaron varias sesiones cortas para revisar avances, resolver dudas y coordinar la integración de los entregables.  
 - **Reunión de finalización:** Consolidación del informe, verificación de los resultados y ajustes finales antes de la entrega.  
+
+### Código del Proyecto
+Todo el código de la solución (notebooks, pipelines y scripts) se encuentra en este repositorio:  
+[Repositorio GitHub - Proyecto 1 Analítica de Textos](https://github.com/afgomezg1/Proyecto1-BI.git)  
