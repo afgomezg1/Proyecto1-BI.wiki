@@ -91,6 +91,13 @@ Es importante resaltar que las explicaciones detalladas y completas están en el
 
 # Resultados
 
+- **K-Nearest Neighbors (Juan Miguel Manrique Cruz):** 
+La validación cruzada 5-fold obtuvo un F1-macro = 0.965, lo que anticipa un rendimiento estable fuera de muestra. En train, el modelo logra accuracy = 0.953 y balanced accuracy = 0.952: en términos simples, acierta cerca del 95% de los casos y lo hace de forma equilibrada entre clases. Por clase, el F1 es 0.937 para ODS1, 0.953 para ODS3 y 0.961 para ODS4; la ligera menor puntuación en ODS1 sugiere mayor solapamiento de vocabulario con otras categorías, pero el desempeño sigue siendo alto. En conjunto, la cercanía entre accuracy y balanced accuracy, y los F1 similares por clase, indican que KNN discrimina bien sin depender de una clase dominante y constituye una opción sólida para el despliegue. En el notebook se pueden ver los resultados más a detalle.
+
+- **Regresión Logística (Andrés Felipe Gómez García):** 
+
+- **Naive Bayes Multinomial (Sebastián Contreras Salazar):**  
+
 # Trabajo en Equipo  
 
 | Integrante                  | Rol(es)                         | Tareas realizadas                                                                                     | Tiempo (horas) | Algoritmo trabajado      | Retos y soluciones                                                                                           | Uso de ChatGPT                                                                                                   |
