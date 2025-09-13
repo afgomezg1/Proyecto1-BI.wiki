@@ -59,6 +59,79 @@
 | ¿Cuáles son las más importantes? | **TF-IDF** (1–2-gram) es la base; SVD es opcional para rendimiento. |
 
 # Entendimiento y Preparación de los Datos
+El entendimiento, perfilamiento, análisis de calidad y la preparación de los datos se encuentra detallada en el notebook. A continuación, se presenta un resumen de lo realizado.
+
+## Entendimiento  
+
+El dataset contiene 2.424 filas y 2 columnas. Se identificó el diccionario siguiente:
+
+| Atributo | Descripción |
+|----------|-------------|
+| **textos** | Opiniones ciudadanas en español, provenientes de mecanismos de participación territorial. |
+| **labels** | Entero en {1, 3, 4}, donde 1 = *Fin de la pobreza*, 3 = *Salud y bienestar*, 4 = *Educación de calidad*. |
+
+Características clave:  
+- Todos los textos son únicos.  
+- Solo existen las 3 clases esperadas en la variable objetivo.  
+- Los textos son en español y corresponden a opiniones cortas.  
+- No se especificaron restricciones sobre longitud, caracteres especiales, ni el criterio de asignación de etiquetas, lo cual fue necesario considerarlo en el perfilamiento, análisis de calidad y preparación.  
+
+## Perfilamiento  
+
+En esta etapa se identificó que las clases están desbalanceadas: la clase 4 tiene 1025 registros, la clase 3 tiene 894 y la clase 1 tiene 505. Este desbalance puede afectar el rendimiento de los modelos, pero la aumentación de datos se dejará para la etapa 2 del proyecto.
+
+Respecto a las características de los textos:  
+- La longitud en caracteres sigue una distribución aproximadamente normal, con media $\approx$ 683 y  desviación estándar $\approx$ 224, sin presencia de textos excesivamente largos.  
+- La cantidad de palabras también tiene una distribución aproximadamente normal, con media $\approx$ 108 y desviación estándar $\approx$ 36, confirmando que la mayoría de opiniones tienen una longitud razonable para la vectorización.  
+- En promedio, por texto un 4.8% de los caracteres son especiales (acentos, puntuación, números), lo cual es esperable en textos en español. Aunque algunos registros presentan un porcentaje alto de caracteres especiales, estos no se consideran erróneos, pues varios contienen información sustancial. 
+- Al ser la presencia de caracteres tildados y caracteres numéricos significativa, se opta por no eliminarlos, concluyendo que en la preparación se deberá encontrar una manera de tenerlos en cuenta.  
+
+En conclusión, el perfilamiento confirma que los datos, aunque desbalanceados en clases, tienen textos de longitudes manejables y con presencia moderada de caracteres especiales, lo cual permite avanzar a la etapa de normalización y vectorización.
+
+## Análisis de calidad
+
+**Completitud**  
+No se encontraron valores nulos en ninguna de las columnas.
+
+**Unicidad**  
+No hay textos duplicados. No se revisan duplicados en *labels* ya que esta variable corresponde a las clases.
+
+**Consistencia**  
+No se identificaron aspectos a evaluar en términos de consistencia. No es posible determinar si los textos son consistentes con las clases asignadas y no hay otras columnas que deban ser consistentes entre sí.
+
+**Validez**  
+- La variable objetivo contiene únicamente las clases esperadas: 1, 3 y 4.  
+- Se cambió el tipo de dato de la columna textos para que sea explícitamente de tipo string.  
+
+## Preparación
+
+Se realizó un preprocesamiento sobre los textos y se creó la representación TF–IDF que se usa en los modelos. Pasos y decisiones clave:
+
+- **Objetivo:** producir los conjuntos de test, train y validation con los vectores tf-idf de 1-gramas y 2-gramas listos para utilizar en los modelos de clasificación.
+
+### Pasos de preprocesamiento
+1. **Normalización inicial**
+   - Pasar todo a minúsculas y strip para eliminar espacios al inicio y final.
+   - Se reemplazan carácteres con acentos por sus equivalentes sin acento.
+   - Los dígitos se convierten a texto (ej. 1 -> "uno").
+   - Se eliminan caracteres especiales restantes.
+
+2. **Tokenización**
+   - Se tokeniza usando nltk en español.
+
+3. **Stemming y stopwords**
+   - Se hace stemming para reducir tokens a sus raíces.
+   - Se eliminan las stopwords para reducir ruido y dimensionalidad.
+
+### Partición de datos
+- Se hizo una triple partición manteniendo índices originales de los textos:
+  - 64% train, 20% test, 16% validation.
+- Se usó stratify en los splits para preservar la proporción de clases, de lo contrario, el desbalance de las clases podría generar particiones no representativas.
+
+### Vectorización TF–IDF
+- Vectorizador tf-idf con unigramas + bigramas.
+- El vectorizador se ajusta únicamente con X_train (fit en train). Esto evita fugas de información.
+- Las estructuras resultantes son los dataframes df_train, df_test y df_val con los vectores tf-idf y los numpy arrays y_train, y_test y y_val con las etiquetas.
 
 # Modelado y Evaluación
 
