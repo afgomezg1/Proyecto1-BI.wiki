@@ -52,7 +52,7 @@
 ## Ingeniería de características
 | Pregunta | Respuesta |
 |---|---|
-| ¿Qué variables/características se utilizan? ¿Qué agregaciones o transformaciones se aplican? | **TF-IDF** de palabras **1–2-gram** (`min_df=2–5`). (Opcional) **char 3–5-gram** para robustez a typos. Metadatos: **longitud del texto**, números/hashtags (si aportan). Transformaciones: **minúsculas**, normalización de tildes, limpieza de **URLs/men­ciones/emojis→tokens**; (opcional) **TruncatedSVD(100–300)** para acelerar KNN en corpora grandes. |
+| ¿Qué variables/características se utilizan? ¿Qué agregaciones o transformaciones se aplican? | **TF-IDF** de palabras **1–2-gram** (`min_df=2–5`). Metadatos: **longitud del texto**, números/hashtags. Transformaciones: **minúsculas**, normalización de tildes, limpieza de **URLs, men­ciones y emojis**. |
 | ¿Cuáles son las más importantes? | **TF-IDF** (1–2-gram) es la base; SVD es opcional para rendimiento. |
 
 
