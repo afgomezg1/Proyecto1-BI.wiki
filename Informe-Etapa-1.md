@@ -64,7 +64,7 @@
 
 Es importante resaltar que las explicaciones detalladas están en el Notebook.
 |Integrante|Algoritmo| Resumen|
-|----------|------|---------|
+|----------|------|-------------------|
 |Juan Miguel Manrique Cruz|K-Nearest Neighbors (KNN)| |
 |Andrés Felipe Gómez García|Regresión Logística|  |
 |Sebastián Contreras Salazar| Naive Bayes|Es un algoritmo de clasificación que se basa en probabilidades. Primero, mira como las caracteristicas estan distribuidas en cada clase. Luego calcula las probabilidades para un nuevo dato, calculando la probabilidad de que pertenezca a cada clase, aplicando el teorema de Bayes: P(Clase|Datos)= P(Datos|Clase)*P(Clase)/P(Datos)         Por otro lado, El modelo Naive Bayes Multinomial con TF-IDF alcanzó un F1-macro de 0.961, con una exactitud del 96.3% y métricas equilibradas entre clases (ODS1: 0.95, ODS3: 0.96, ODS4: 0.97). Estos valores muestran que el modelo clasifica de forma confiable y consistente, incluso con el desbalance de datos.|
