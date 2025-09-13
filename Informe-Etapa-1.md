@@ -3,7 +3,7 @@
 - Sebastián Contreras Salazar - 202020903
 - Juan Miguel Manrique Cruz - 202021447
 # Documentación del Proceso de Aprendizaje Automático (Canvas)
-[CanvasML v1.2.1 (1).pdf](https://github.com/user-attachments/files/22312163/CanvasML.v1.2.1.1.pdf)
+[CanvasML.pdf](https://github.com/user-attachments/files/22312163/CanvasML.v1.2.1.1.pdf)
 
 ## Tarea de aprendizaje
 | Pregunta | Respuesta |
