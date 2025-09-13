@@ -64,11 +64,26 @@
 
 Es importante resaltar que las explicaciones detalladas y completas están en el Notebook.
 
-| Integrante                  | Algoritmo                   | Resumen |
-|------------------------------|-----------------------------|---------|
-| Juan Miguel Manrique Cruz    | K-Nearest Neighbors (KNN)   | Clasificador basado en la cercanía de un punto a sus vecinos más próximos. Se probó con distintos valores de *k* y métricas de distancia. Aunque tuvo buen desempeño, presentó mayor variabilidad y tiempos de cómputo más altos. |
-| Andrés Felipe Gómez García   | Regresión Logística         | Modelo lineal que estima probabilidades de pertenencia a cada clase. Sirvió como baseline y alcanzó un F1-macro de 0.948, con estabilidad entre clases pero menor recall en ODS1. |
-| Sebastián Contreras Salazar  | Naive Bayes Multinomial     | Algoritmo de clasificación probabilístico que aplica el teorema de Bayes.<br>P(Clase|Datos) = P(Datos|Clase) × P(Clase) / P(Datos).<br>Con TF-IDF alcanzó un F1-macro de 0.961 y accuracy de 96.3%, con métricas equilibradas en todas las clases (ODS1: 0.95, ODS3: 0.96, ODS4: 0.97). Esto demuestra confiabilidad y consistencia aun con desbalance de datos. |
+| Integrante                 | Algoritmo                 | Resumen breve |
+|-----------------------------|---------------------------|---------------|
+| Juan Miguel Manrique Cruz   | K-Nearest Neighbors (KNN) | Clasificador por cercanía de vecinos |
+| Andrés Felipe Gómez García  | Regresión Logística       | Modelo lineal probabilístico |
+| Sebastián Contreras Salazar | Naive Bayes Multinomial   | Clasificador probabilístico basado en Bayes |
+
+---
+
+### Detalle de los modelos
+
+- **K-Nearest Neighbors (Juan Miguel Manrique Cruz):**  
+  Clasificador basado en la cercanía de un punto a sus vecinos más próximos. Se probó con distintos valores de *k* y métricas de distancia. Aunque tuvo buen desempeño, presentó mayor variabilidad y tiempos de cómputo más altos, lo que afecta su escalabilidad.
+
+- **Regresión Logística (Andrés Felipe Gómez García):**  
+  Modelo lineal que estima probabilidades de pertenencia a cada clase. Sirvió como baseline y alcanzó un **F1-macro de 0.948**, con estabilidad entre clases pero menor recall en ODS1, lo que evidencia la dificultad de esta clase minoritaria.
+
+- **Naive Bayes Multinomial (Sebastián Contreras Salazar):**  
+  Algoritmo de clasificación probabilístico que aplica el teorema de Bayes:  
+  **P(Clase|Datos) = P(Datos|Clase) × P(Clase) / P(Datos)**.  
+  Con representaciones **TF-IDF**, el modelo alcanzó un **F1-macro de 0.961** y una **exactitud del 96.3%**, con métricas equilibradas en todas las clases (ODS1: 0.95, ODS3: 0.96, ODS4: 0.97). Esto demuestra que clasifica de forma confiable y consistente, incluso con el desbalance de datos. Además, ofrece interpretabilidad al identificar las palabras clave más representativas de cada ODS.
 
 # Resultados
 
