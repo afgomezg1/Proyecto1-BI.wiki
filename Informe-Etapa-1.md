@@ -62,12 +62,13 @@
 
 # Modelado y Evaluación
 
-Es importante resaltar que las explicaciones detalladas están en el Notebook.
-|Integrante|Algoritmo|Resumen|
-|-----------------------------------------------------|-------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|Juan Miguel Manrique Cruz|K-Nearest Neighbors (KNN)| |
-|Andrés Felipe Gómez García|Regresión Logística|  |
-|Sebastián Contreras Salazar| Naive Bayes|Es un algoritmo de clasificación que se basa en probabilidades. Primero, mira como las caracteristicas estan distribuidas en cada clase. Luego calcula las probabilidades para un nuevo dato, calculando la probabilidad de que pertenezca a cada clase, aplicando el teorema de Bayes: P(Clase|Datos)= P(Datos|Clase)*P(Clase)/P(Datos) Por otro lado, El modelo Naive Bayes Multinomial con TF-IDF alcanzó un F1-macro de 0.961, con una exactitud del 96.3% y métricas equilibradas entre clases (ODS1: 0.95, ODS3: 0.96, ODS4: 0.97). Estos valores muestran que el modelo clasifica de forma confiable y consistente, incluso con el desbalance de datos.|
+Es importante resaltar que las explicaciones detalladas y completas están en el Notebook.
+
+| Integrante                  | Algoritmo                   | Resumen |
+|------------------------------|-----------------------------|---------|
+| Juan Miguel Manrique Cruz    | K-Nearest Neighbors (KNN)   | Clasificador basado en la cercanía de un punto a sus vecinos más próximos. Se probó con distintos valores de *k* y métricas de distancia. Aunque tuvo buen desempeño, presentó mayor variabilidad y tiempos de cómputo más altos. |
+| Andrés Felipe Gómez García   | Regresión Logística         | Modelo lineal que estima probabilidades de pertenencia a cada clase. Sirvió como baseline y alcanzó un F1-macro de 0.948, con estabilidad entre clases pero menor recall en ODS1. |
+| Sebastián Contreras Salazar  | Naive Bayes Multinomial     | Algoritmo de clasificación probabilístico que aplica el teorema de Bayes.<br>P(Clase|Datos) = P(Datos|Clase) × P(Clase) / P(Datos).<br>Con TF-IDF alcanzó un F1-macro de 0.961 y accuracy de 96.3%, con métricas equilibradas en todas las clases (ODS1: 0.95, ODS3: 0.96, ODS4: 0.97). Esto demuestra confiabilidad y consistencia aun con desbalance de datos. |
 
 # Resultados
 
