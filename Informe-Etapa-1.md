@@ -2,8 +2,9 @@
 - Andrés Felipe Gómez García - 202021189
 - Sebastián Contreras Salazar - 202020903
 - Juan Miguel Manrique Cruz - 202021447
+
 # Documentación del Proceso de Aprendizaje Automático (Canvas)
-[CanvasML.pdf](https://github.com/user-attachments/files/22312163/CanvasML.v1.2.1.1.pdf)
+[CanvasML Gráfico](https://github.com/user-attachments/files/22312163/CanvasML.v1.2.1.1.pdf)
 
 ## Tarea de aprendizaje
 | Pregunta | Respuesta |
@@ -57,9 +58,10 @@
 | ¿Qué variables/características se utilizan? ¿Qué agregaciones o transformaciones se aplican? | **TF-IDF** de palabras **1–2-gram** (`min_df=2–5`). Metadatos: **longitud del texto**, números/hashtags. Transformaciones: **minúsculas**, normalización de tildes, limpieza de **URLs, men­ciones y emojis**. |
 | ¿Cuáles son las más importantes? | **TF-IDF** (1–2-gram) es la base; SVD es opcional para rendimiento. |
 
-
 # Entendimiento y Preparación de los Datos
+
 # Modelado y Evaluación
+
 |Integrante|Algoritmo|
 |----------|------|
 |Juan Miguel Manrique Cruz||
@@ -68,7 +70,7 @@
 
 # Resultados
 
-### Trabajo en Equipo  
+# Trabajo en Equipo  
 
 | Integrante                  | Rol(es)                         | Tareas realizadas                                                                                     | Tiempo (horas) | Algoritmo trabajado      | Retos y soluciones                                                                                           | Uso de ChatGPT                                                                                                   |
 |------------------------------|---------------------------------|-------------------------------------------------------------------------------------------------------|----------------|--------------------------|---------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------|
@@ -78,7 +80,7 @@
 
 ---
 
-### Distribución de Puntos  
+## Distribución de Puntos  
 
 | Integrante                  | Puntos |
 |------------------------------|--------|
@@ -87,23 +89,23 @@
 | **Sebastián Contreras Salazar** | 33.3   |
  
 
-### Puntos a mejorar para la siguiente entrega
+## Puntos a mejorar para la siguiente entrega
 - Definir con mayor claridad los roles y responsabilidades desde el inicio para evitar traslapes de tareas.  
 - Incrementar la frecuencia de reuniones de seguimiento para validar avances antes de las fechas de entrega.  
 - Documentar de forma más sistemática los experimentos y pruebas, facilitando la comparación de modelos y resultados.  
 - Mejorar la comunicación en la fase de ideación para asegurar que todos los integrantes comprendan y aporten al enfoque del proyecto.  
 
-### Roles asumidos
+## Roles asumidos
 - **Líder de proyecto y de negocio (Sebastián Contreras Salazar):** Coordinó la gestión del proyecto, estableció fechas de reuniones y entregables, y aseguró la alineación con el contexto del UNFPA.  
 - **Líder de datos (Andrés Felipe Gómez García):** Gestionó los datos del proyecto, se encargó de la preparación y limpieza de los mismos, y garantizó su disponibilidad en el repositorio.  
 - **Líder de analítica (Juan Miguel Manrique Cruz):** Supervisó las tareas de modelado y evaluación, asegurando que se alcanzaran métricas de calidad y que se seleccionara el mejor modelo.  
 
-### Reuniones realizadas
+## Reuniones realizadas
 - **Reunión de lanzamiento y planeación:** Definición de roles, calendario de entregables y metodología de trabajo.  
 - **Reunión de ideación:** Discusión sobre el problema de negocio, los ODS seleccionados y los enfoques analíticos a emplear.  
 - **Reuniones de seguimiento:** Se realizaron varias sesiones cortas para revisar avances, resolver dudas y coordinar la integración de los entregables.  
 - **Reunión de finalización:** Consolidación del informe, verificación de los resultados y ajustes finales antes de la entrega.  
 
-### Código del Proyecto
+## Código del Proyecto
 Todo el código de la solución (notebooks, pipelines y scripts) se encuentra en este repositorio:  
 [Repositorio GitHub - Proyecto 1 Analítica de Textos](https://github.com/afgomezg1/Proyecto1-BI.git)  
