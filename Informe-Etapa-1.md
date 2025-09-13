@@ -84,3 +84,21 @@
 | **Juan Miguel Manrique Cruz** | 33.3   |
 | **Andrés Felipe Gómez García** | 33.4   |
 | **Sebastián Contreras Salazar** | 33.3   |
+ 
+
+### Puntos a mejorar para la siguiente entrega
+- Definir con mayor claridad los roles y responsabilidades desde el inicio para evitar traslapes de tareas.  
+- Incrementar la frecuencia de reuniones de seguimiento para validar avances antes de las fechas de entrega.  
+- Documentar de forma más sistemática los experimentos y pruebas, facilitando la comparación de modelos y resultados.  
+- Mejorar la comunicación en la fase de ideación para asegurar que todos los integrantes comprendan y aporten al enfoque del proyecto.  
+
+### Roles asumidos
+- **Líder de proyecto y de negocio (Sebastián Contreras Salazar):** Coordinó la gestión del proyecto, estableció fechas de reuniones y entregables, y aseguró la alineación con el contexto del UNFPA.  
+- **Líder de datos (Andrés Felipe Gómez García):** Gestionó los datos del proyecto, se encargó de la preparación y limpieza de los mismos, y garantizó su disponibilidad en el repositorio.  
+- **Líder de analítica (Juan Miguel Manrique Cruz):** Supervisó las tareas de modelado y evaluación, asegurando que se alcanzaran métricas de calidad y que se seleccionara el mejor modelo.  
+
+### Reuniones realizadas
+- **Reunión de lanzamiento y planeación:** Definición de roles, calendario de entregables y metodología de trabajo.  
+- **Reunión de ideación:** Discusión sobre el problema de negocio, los ODS seleccionados y los enfoques analíticos a emplear.  
+- **Reuniones de seguimiento:** Se realizaron varias sesiones cortas para revisar avances, resolver dudas y coordinar la integración de los entregables.  
+- **Reunión de finalización:** Consolidación del informe, verificación de los resultados y ajustes finales antes de la entrega.  
