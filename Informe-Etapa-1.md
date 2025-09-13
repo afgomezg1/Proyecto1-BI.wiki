@@ -62,7 +62,7 @@
 |----------|------|
 |Juan Miguel Manrique Cruz||
 |Andrés Felipe Gómez García|Regresión Logística|
-|Sebastián Contreras Salazar||
+|Sebastián Contreras Salazar| Naive Bayes|
 
 # Resultados
 
