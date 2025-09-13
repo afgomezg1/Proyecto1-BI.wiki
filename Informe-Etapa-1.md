@@ -1,6 +1,6 @@
 # Integrantes
 - Andrés Felipe Gómez García - 202021189
--
+- Sebastián Contreras Salazar - 202020903
 -
 # Documentación del Proceso de Aprendizaje Automático
 ## Tarea de aprendizaje
