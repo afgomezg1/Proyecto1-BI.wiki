@@ -64,7 +64,7 @@
 
 |Integrante|Algoritmo|
 |----------|------|
-|Juan Miguel Manrique Cruz||
+|Juan Miguel Manrique Cruz|K-Nearest Neighbors (KNN)|
 |Andrés Felipe Gómez García|Regresión Logística|
 |Sebastián Contreras Salazar| Naive Bayes|
 
