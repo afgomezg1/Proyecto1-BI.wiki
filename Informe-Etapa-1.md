@@ -156,8 +156,8 @@ Los modelos se encuentran detallados en el notebook. Acá se resumen algunos asp
   KNN compara contra muchos textos; así que la predicción puede volverse más lenta si el histórico crece mucho.
   Aunque tuvo buen desempeño, presentó mayor variabilidad, y un F-score un poco más bajo al compararlo con los demás modelos.
 
-- **Regresión Logística (Andrés Felipe Gómez García):**  
-  Modelo lineal que estima probabilidades de pertenencia a cada clase. Sirvió como baseline y alcanzó un **F1-macro de 0.948**, con estabilidad entre clases pero menor recall en ODS1, lo que evidencia la dificultad de esta clase minoritaria.
+- **Regresión Logística (Andrés Felipe Gómez García):**
+La regresión logística, un modelo lineal probabilístico, fue usada en su variante multinomial para casos multiclase. Se optimizaron C, la regularización, y class\_weight mediante validación cruzada estratificada (5-fold) con f1\_macro como objetivo. Se eligió porque funciona bien con representaciones tf-idf, entrega probabilidades útiles para priorización y sus coeficientes permiten identificar qué n-gramas que impulsan las predicciones por ODS. La evaluación muestra un modelo de alta calidad, con exactitud 0.9629 y F1 macro 0.9599, lo que indica rendimiento consistente entre clases. Para OBS 1 la precisión es 0.9500 y el recall 0.9406, i.e. el 95% de los textos etiquetados como OBS 1 son correctos y se recuperaron el 94.06% de los textos que realmente son OBS 1. Para OBS 3 la precisión es 0.9508 y el recall 0.9721, i.e. cobertura muy alta con pocas falsas inclusiones. Para OBS 4 la precisión es 0.9802 y el recall 0.9659, i.e. es la clase con menos falsos positivos y también con muy buen recall. En conjunto, los F1 por clase (0.9453, 0.9613 y 0.9730) muestran un balance sólido entre precisión y cobertura, lo que sugiere un clasificador robusto para este test. No obstante, el modelo tuvo menor recall en el ODS 1, lo que evidencia la dificultad de esta clase minoritaria relativo a las otras clases.
 
 - **Naive Bayes Multinomial (Sebastián Contreras Salazar):**  
   Algoritmo de clasificación probabilístico que aplica el teorema de Bayes:  
